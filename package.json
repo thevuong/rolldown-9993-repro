@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-9993-repro",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node dist/entry-2.js",
+    "repro": "node build.mjs && node dist/entry-2.js"
+  },
+  "devDependencies": {
+    "rolldown": "1.1.3"
+  }
+}
